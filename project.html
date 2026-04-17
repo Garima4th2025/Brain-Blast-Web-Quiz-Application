@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BrainBlast Quiz</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="background-blur"></div>
+
+  <header><h1>🧠 BrainBlast Quiz</h1></header>
+
+  <main class="container">
+    <div id="start-screen">
+      <img src="https://assets.thehansindia.com/h-upload/2023/12/18/1407606-quiz.webp" class="quiz-icon" />
+      <h2>Ready to challenge your brain?</h2>
+      <p>Select difficulty and start the quiz</p>
+      <div class="levels">
+        <button class="level-btn" data-level="easy">Easy</button>
+        <button class="level-btn" data-level="medium">Medium</button>
+        <button class="level-btn" data-level="hard">Hard</button>
+      </div>
+      <button id="start-btn" disabled>Start Quiz</button>
+      <button id="view-leaderboard">View Leaderboard</button>
+    </div>
+
+    <div id="quiz-box" class="hidden">
+      <div class="top-bar">
+        <span id="question-count">Question 1/5</span>
+        <div class="timer-bar"><div id="timer-fill"></div></div>
+      </div>
+      <div class="question-card"><h2 id="question"></h2></div>
+      <div id="options"></div>
+      <button id="next-btn" disabled>Next</button>
+    </div>
+  </main>
+
+  <footer class="app-footer">© 2025 Quiz App by <strong>Garima Mahendru</strong></footer>
+  <script src="script.js"></script>
+</body>
+</html>
